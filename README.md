@@ -14,7 +14,7 @@ I design and build scalable backend services, B2B/SaaS products, and AI-assisted
 ### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=go,php,laravel,ts,js,nodejs,nestjs,react,nextjs,tailwind,postgres,mysql,sqlite,docker,linux,cloudflare" />
+  <img src="https://skillicons.dev/icons?i=go,rust,php,laravel,ts,nodejs,nestjs,react,nextjs,postgres,mysql,sqlite,docker,linux,cloudflare" />
 </p>
 
 ### Connect

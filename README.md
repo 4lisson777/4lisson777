@@ -1,21 +1,24 @@
-### Hi, I'm Alisson. 👨🏻‍💻
+# Hi, I'm Alisson 👋
 
-- 👨🏻‍💻 Developing high-performance websites at <a href="https://www.inovarsistemas.com/" target="_blank">Inovar Sistemas</a>.
-- 🔭 Building web applications with React/NextJs ⚛️.
-- 🌱 Studying backend and UI/UX.
+**Software Engineer & Product Builder**
 
-##### See more:
-* <a href="https://www.linkedin.com/in/alisson777/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-* My website: <a href="https://4lisson.dev.br/en" target="_blank">4lisson.dev.br</a>
-* Email: 4lisson.developer@gmail.com
+I design and build scalable backend services, B2B/SaaS products, and AI-assisted engineering workflows. Focused on turning complex business problems into reliable, well-architected software.
 
-##
+### What I'm focused on
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg">
-</div>
+- **Backend & Distributed Systems** — Designing APIs, async workers, queues, and modular architectures using **Go**, **Laravel (PHP)**, and **Node.js / NestJS**.
+- **Product & Full-Stack Engineering** — Building web and local-first desktop applications with **TypeScript**, **React**, **Next.js**, and **Tauri**.
+- **AI Engineering & Automation** — Exploring **MCP (Model Context Protocol)**, multi-agent systems, and Specification-Driven Development (SDD).
+- **Infrastructure & Self-Hosting** — Managing production environments with **Docker**, **Linux**, **Traefik**, and **Cloudflare**.
+
+### Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=go,php,laravel,ts,js,nodejs,nestjs,react,nextjs,tailwind,postgres,mysql,sqlite,docker,linux,cloudflare" />
+</p>
+
+### Connect
+
+- **Website:** [4lisson.dev.br](https://4lisson.dev.br/en)
+- **LinkedIn:** [linkedin.com/in/alisson777](https://www.linkedin.com/in/alisson777/)
+- **Email:** [4lisson.developer@gmail.com](mailto:4lisson.developer@gmail.com)
